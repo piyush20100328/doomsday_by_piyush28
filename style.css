@@ -30,7 +30,7 @@ figure::before {
   position: absolute;
   z-index: -1;
   inset: 0;
-  background: url(./images/doom-back.jpg) center/cover;
+  background: url(./images/doom-back.jpg4) center/cover;
   transform-origin: bottom;
   filter: brightness(.9);
   transition: .5s;
